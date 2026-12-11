@@ -1,0 +1,5 @@
+cache/
+aptv-proxy.m3u
+aptv-proxy.tsv
+report-direct.tsv
+__pycache__/
