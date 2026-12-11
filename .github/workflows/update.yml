@@ -1,0 +1,26 @@
+name: update
+on:
+  schedule:
+    - cron: "0 22 * * *" # 每天北京时间 06:00
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python build.py
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aptv.m3u report.tsv
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: update playlist"
+          git push
+          curl -s "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/aptv.m3u" || true
