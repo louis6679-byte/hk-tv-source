@@ -1,4 +1,8 @@
 #EXTM3U x-tvg-url="https://epg.112114.xyz/pp.xml"
+#EXTINF:-1 tvg-id="Bloomberg TV Asia" tvg-name="Bloomberg TV Asia" tvg-logo="" group-title="香港",Bloomberg TV Asia
+https://bloomberg.com/media-manifest/streams/asia.m3u8
+#EXTINF:-1 tvg-id="Bloomberg TV Asia Live Event" tvg-name="Bloomberg TV Asia Live Event" tvg-logo="" group-title="香港",Bloomberg TV Asia Live Event
+https://bloomberg.com/media-manifest/streams/asia-event.m3u8
 #EXTINF:-1 tvg-id="HOY Infotainment" tvg-name="HOY Infotainment" tvg-logo="" group-title="香港",HOY Infotainment
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 tvg-id="HOY International Business Channel" tvg-name="HOY International Business Channel" tvg-logo="" group-title="香港",HOY International Business Channel
@@ -21,7 +25,15 @@ https://rthktv36-live.akamaized.net/hls/live/2112176/RTHKTV36/master.m3u8
 https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 #EXTINF:-1 tvg-id="CGNTV Chinese" tvg-name="CGNTV Chinese" tvg-logo="" group-title="台湾",CGNTV Chinese
 https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
+#EXTINF:-1 tvg-id="GOOD TV CH1 綜合台" tvg-name="GOOD TV CH1 綜合台" tvg-logo="" group-title="台湾",GOOD TV CH1 綜合台
+https://live.streamingfast.net/osmflivech1.m3u8
+#EXTINF:-1 tvg-id="GOOD TV CH2 真理台" tvg-name="GOOD TV CH2 真理台" tvg-logo="" group-title="台湾",GOOD TV CH2 真理台
+https://live.streamingfast.net/osmflivech2.m3u8
 #EXTINF:-1 tvg-id="Taiwan Indigenous TV" tvg-name="Taiwan Indigenous TV" tvg-logo="" group-title="台湾",Taiwan Indigenous TV
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
+#EXTINF:-1 tvg-id="大立電視台" tvg-name="大立電視台" tvg-logo="" group-title="台湾",大立電視台
+http://www.dalitv.com.tw:4568/live/dali/index.m3u8
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://live.fanmingming.cn/tv/CCTV1.png" group-title="央视",CCTV1
 https://liveplay-srs.voc.com.cn/hls/tv/134_180adf.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://live.fanmingming.cn/tv/CCTV4.png" group-title="央视",CCTV4
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cctv_4/live.livx/playlist.m3u8
